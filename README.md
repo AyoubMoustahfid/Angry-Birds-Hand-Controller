@@ -27,18 +27,26 @@ npm run desktop:dist
 
 Packaged output is written to `release/`.
 
-## Download and install released builds
+## Download and open — no VS Code or commands
 
-Open the repository’s **GitHub Releases** page and choose the release matching the
-`v*` tag. Download the Windows installer/portable executable or the macOS
-`.dmg`/`.zip` package from that release.
+Open the repository’s **[GitHub Releases](https://github.com/AyoubMoustahfid/Angry-Birds-Hand-Controller/releases)** page and choose the newest release.
 
-- **Windows:** run the `*-win-*.exe` NSIS installer and follow its prompts, or
-  run the `*-win-*.exe` portable build (electron-builder labels portable outputs
-  separately from NSIS). Remove or replace older copies when upgrading.
-- **macOS:** open the `.dmg`, drag **Wing Hand Slingshot** to Applications, then
-  launch it from Applications. If using the `.zip`, extract and move the app to
-  Applications.
+### Windows
+
+1. Download `Wing Hand Slingshot-*-Windows-x64-Setup.exe` and run it, or download
+   `Wing Hand Slingshot-*-Windows-x64-Portable.exe`.
+2. Open the installed app from the Start menu, or double-click the portable `.exe`.
+   No Node.js, VS Code, or terminal commands are required.
+
+### macOS
+
+1. Download `Wing Hand Slingshot-*-MacOS-universal.dmg`.
+2. Open the `.dmg`, then drag **Wing Hand Slingshot** into Applications.
+3. Open it from Applications. The universal package supports both Intel and Apple
+   Silicon Macs.
+
+The `.zip` release is an alternative: unzip it and move **Wing Hand Slingshot.app**
+to Applications.
 
 The automated macOS packages are unsigned and not notarized. macOS Gatekeeper
 may report that the app is from an unidentified developer or block it. After

@@ -1,6 +1,6 @@
 {
   "name": "hand-slingshot",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "An original slingshot game controlled with webcam hand tracking — MediaPipe Hands + Matter.js, vanilla ES modules, Vite.",
   "type": "module",
   "main": "electron/main.cjs",
@@ -64,6 +64,12 @@
     },
     "mac": {
       "category": "public.app-category.games",
+      "artifactName": "${productName}-${version}-MacOS-${arch}.${ext}",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "extendInfo": {
+        "NSCameraUsageDescription": "Wing Hand Slingshot uses the camera for optional hand tracking."
+      },
       "target": [
         "dmg",
         "zip"
