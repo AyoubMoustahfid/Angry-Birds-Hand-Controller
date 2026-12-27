@@ -1,0 +1,22 @@
+# Dependencies / build
+node_modules/
+dist/
+release/
+
+# Vendored at install time by scripts/vendor-mediapipe.mjs (postinstall)
+public/mediapipe/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python dev-server cruft
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+Qanot.html
